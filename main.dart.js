@@ -71441,7 +71441,7 @@ o=c.z
 if(o!=null&&o.length!==0){n=B.a4.a4(0.12)
 l=A.W(4)
 k=A.be(B.a4.a4(0.3),1)
-B.d.G(r,A.a([B.aK,A.ar(g,A.R(A.a([B.SP,B.ao,A.ab(A.x("Airport Sign: "+o,g,g,g,B.pZ,g,g,g),1)],m),B.k,B.h,B.i,0,g),B.o,g,g,new A.ao(n,g,k,l,g,g,B.w),g,g,g,B.fE,g,g,g)],m))}if(c.gtT())B.d.G(r,A.a([h.E4(B.cl,"Pickup: Airport \u2192 Hotel",B.ob,c.ga8Q()),h.E4(B.ft,"Departure: Hotel \u2192 Airport",B.oc,c.ga8P())],m))
+B.d.G(r,A.a([B.aK,A.ar(g,A.R(A.a([B.SP,B.ao,A.ab(A.x("Airport Sign: "+o,g,g,g,B.pZ,g,g,g),1)],m),B.k,B.h,B.i,0,g),B.o,g,g,new A.ao(n,g,k,l,g,g,B.w),g,g,g,B.fE,g,g,g)],m))}if(c.gtT())B.d.G(r,A.a([h.E4(B.cl,"Arrival: Airport \u2192 Hotel",B.ob,c.ga8Q()),h.E4(B.ft,"Departure: Hotel \u2192 Airport",B.oc,c.ga8P())],m))
 else if(c.d==="activity"){o=c.ga8Q()
 B.d.G(r,A.a([h.E4(($.f===B.e?B.c:B.b).c,"Pickup: Hotel \u2192 Activity",B.eL,o),h.E4(B.fr,"Departure: Activity \u2192 Hotel",B.vi,c.ga8P())],m))}else{o=A.a([A.au(B.vt,($.f===B.e?B.c:B.b).c,g,13),B.ao,A.ab(A.x("From: "+c.r,g,g,g,B.pY,g,g,g),1)],m)
 n=c.x
@@ -71830,7 +71830,7 @@ i=i.length!==0?i:b0
 h=B.f.K(a9.as.a.a)
 h=h.length!==0?h:b0
 g=a9.at
-f=new A.nc("Airport Pickup",m,l,o,i,h,g.length!==0?B.d.gO(g):b0)
+f=new A.nc("Arrival",m,l,o,i,h,g.length!==0?B.d.gO(g):b0)
 o=B.f.K(a9.ax.a.a)
 o=o.length!==0?o:b0
 i=B.f.K(a9.ay.a.a)
@@ -71838,7 +71838,7 @@ i=i.length!==0?i:b0
 h=B.f.K(a9.ch.a.a)
 h=h.length!==0?h:b0
 g=a9.CW
-e=new A.nc("Airport Drop-off / Departure",k,j,o,i,h,g.length!==0?B.d.gO(g):b0)}else if(o==="activity"){m=B.f.K(a9.r.a.a)
+e=new A.nc("Departure",k,j,o,i,h,g.length!==0?B.d.gO(g):b0)}else if(o==="activity"){m=B.f.K(a9.r.a.a)
 if(!(m.length!==0)){o=B.f.K(a9.cx.a.a)
 m=o.length!==0?o:b2}l=B.f.K(a9.w.a.a)
 if(!(l.length!==0)){o=B.f.K(a9.cy.a.a)
@@ -72004,7 +72004,7 @@ d=g==null
 q=!d
 p=q?new A.c2("Add Transfer",new A.aWA(this.a,a,g),B.be,!1,!1,k):k
 o=t.p
-p=A.a([new A.pt("Transfers & Shuttles","Manage Arrival-Departure Transfers (airport pickups & departures), Activity Transfers (gala dinner, team activities), and Departure Transfers (airport drop-offs). All schedules in Cairo local time.",p,k),B.cY],o)
+p=A.a([new A.pt("Transfers & Shuttles","Manage Arrival-Departure Transfers (arrivals & departures), Activity Transfers (gala dinner, team activities), and Departure Transfers. All schedules in Cairo local time.",p,k),B.cY],o)
 if(q){q=this.a
 e=q.amz(e.gD(f),q.d==="all","All Transfers",new A.aWB(q))
 n=q.E6(B.cl,c.length,B.k8,q.d==="arrival",j,new A.aWC(q))
@@ -72014,13 +72014,13 @@ B.d.G(p,A.a([A.R(A.a([e,B.J,n,B.J,q.E6(l.c,m,B.ka,q.d==="activity",i,new A.aWD(q
 else{e=A.a([],o)
 d=this.a
 q=d.d
-if(q==="all"||q==="arrival"){q=A.a([d.N_(B.cl,a,g,B.k8,c,"arrival","Airport terminal pick-ups, flight arrival & departure transfers, and hotel check-in/out shuttles.",j)],o)
+if(q==="all"||q==="arrival"){q=A.a([d.N_(B.cl,a,g,B.k8,c,"arrival","Arrival & departure transfers, flight schedules, and hotel check-in/out shuttles.",j)],o)
 if(d.d==="all")B.d.G(q,A.a([B.lk,A.kL(($.f===B.e?B.c:B.b).x,k,1),B.lk],o))
 B.d.G(e,q)}q=d.d
 if(q==="all"||q==="activity"){q=A.a([d.N_(($.f===B.e?B.c:B.b).c,a,g,B.ka,s,"activity","Transfers for social activities, team challenges, and gala dinner.",i)],o)
 if(d.d==="all")B.d.G(q,A.a([B.lk,A.kL(($.f===B.e?B.c:B.b).x,k,1),B.lk],o))
 B.d.G(e,q)}q=d.d
-if(q==="all"||q==="departure")B.d.G(e,A.a([d.N_(B.a4,a,g,B.k9,r,"departure","Airport drop-offs, flight transfer schedules, and hotel check-out shuttles.",h)],o))
+if(q==="all"||q==="departure")B.d.G(e,A.a([d.N_(B.a4,a,g,B.k9,r,"departure","Departure transfers, flight schedules, and hotel check-out shuttles.",h)],o))
 B.d.G(p,e)}return A.d6(A.aa(p,B.q,B.h,B.i,0,B.n),k,B.aT,k,k,B.T)},
 $S:45}
 A.aWx.prototype={
